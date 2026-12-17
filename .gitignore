@@ -1,0 +1,10 @@
+# Unity generated directories
+/Library/
+/Temp/
+/Logs/
+/UserSettings/
+
+# Generated IDE project files
+/*.csproj
+/*.sln
+/*.slnx
